@@ -58,7 +58,7 @@ export function TrainingProgressSection({
     },
     {
       id: 'quiz_incomplete',
-      label: 'Quiz Left',
+      label: 'Quiz started, not completed',
       sublabel: '330 Q3 · 90 other Qs',
       total: CHAIN_SUMMARY.quizStartedIncomplete,
       stage: 'stopped_q3',

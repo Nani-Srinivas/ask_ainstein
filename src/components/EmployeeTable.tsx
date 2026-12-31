@@ -214,8 +214,7 @@ export function EmployeeTable({
             Employee Roster
           </h2>
           <p className="mt-0.5 text-[12px] text-[#5C7065] dark:text-emerald-100/65">
-            Illustrative sample data · {totalSampleCount} representative records mirroring
-            chain-wide assignment ratios
+            Illustrative employee records · Sample restaurant data
           </p>
         </div>
 
@@ -351,7 +350,7 @@ export function EmployeeTable({
               >
                 <span>
                   {selectedLocation === 'My Restaurant — Harbor Street #04 (Demo)'
-                    ? 'My Restaurant'
+                    ? 'Harbor Street #04'
                     : selectedLocation.replace(' (Sample)', '')}
                 </span>
                 <X className="h-3 w-3" />

@@ -66,13 +66,13 @@ export function KpiSummary({
 
             <div
               className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-full border border-[#D5F0DF] bg-[#EAF7EF] px-3 text-[11.5px] font-medium text-[#009A44] dark:border-[#00B651]/20 dark:bg-[#00B651]/15 dark:text-[#00D460]"
-              aria-label="Current restaurant: My Restaurant"
+              aria-label="Current restaurant: Harbor Street #04"
             >
               <MapPin
                 className="h-3 w-3 text-[#009A44] dark:text-[#00D460]"
                 aria-hidden="true"
               />
-              <span>My Restaurant</span>
+              <span>Harbor Street #04</span>
             </div>
           </div>
 
