@@ -11,7 +11,7 @@ interface HeaderProps {
 }
 
 const LOGO_URL = '/assets/aistudio/logo-wordmark-dark_9cff4c76.png';
-const AVATAR_URL = '/src/assets/images/manager_avatar_1798692800063.jpg';
+const AVATAR_URL = '/src/assets/images/manager_avatar_1798692800063.png';
 
 const NAV_TABS: { id: NavSection; label: string }[] = [
   { id: 'overview', label: 'Overview' },
@@ -117,7 +117,7 @@ export function Header({
           {!imgFailed ? (
             <img
               src={AVATAR_URL}
-              alt="Sarah Jenkins"
+              alt="Srinivas Errollu"
               referrerPolicy="no-referrer"
               onError={() => setImgFailed(true)}
               className="h-8 w-8 rounded-full object-cover object-top"
@@ -129,7 +129,7 @@ export function Header({
           )}
           <div className="hidden leading-tight sm:block">
             <p className="text-[12.5px] font-semibold text-[#062B1A] dark:text-white">
-              Sarah Jenkins
+              Srinivas Errollu
             </p>
             <p className="text-[11px] text-[#5C7065] dark:text-emerald-100/60">
               Restaurant Manager

@@ -8,11 +8,32 @@ This contains everything you need to run your app locally.
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Set `GEMINI_API_KEY` in `.env.local` to your Gemini API key:
+   ```text
+   GEMINI_API_KEY=your_api_key_here
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open the app in your browser at [http://localhost:3000](http://localhost:3000).
+
+## Restaurant Manager Dashboard
+
+The desktop dashboard gives restaurant managers a clear view of employee food-safety training and quickly identifies who needs support:
+
+![Ask Ainstein restaurant manager dashboard](src/assets/images/manager-dashboard-screenshot.png)
+
+- **Training overview:** Shows total employees, completed courses, stopped training, incomplete courses, and unopened courses.
+- **Needs Attention:** Highlights employees who are stuck in training, have not started, or need a course-related intervention.
+- **Training progress:** Compares status across teams and shows how many employees finished or dropped off.
+- **Employee roster:** Lists employees, roles, course status, progress, last activity, and the next available action.
+- **Manager actions:** Supports filtering, exporting a CSV, and opening employee details directly from the roster.
+
+This screen is designed for a full-size office computer: the layout prioritizes scanability, status clarity, and quick follow-up over a mobile-first presentation.

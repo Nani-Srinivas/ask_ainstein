@@ -284,7 +284,7 @@ export default function App() {
               <div className="flex flex-wrap items-end justify-between gap-3 pt-1">
                 <div>
                   <h1 className="font-display text-[28px] font-bold leading-tight tracking-tight text-[#062B1A] sm:text-[32px] dark:text-white">
-                    Good morning, Sarah
+                    Good morning, Srinivas
                   </h1>
                   <p className="mt-1 text-[13.5px] text-[#5C7065] dark:text-emerald-100/65">
                     Stay on top of annual food safety training, see who needs help, and decide what
