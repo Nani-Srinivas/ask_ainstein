@@ -31,9 +31,14 @@ The desktop dashboard gives restaurant managers a clear view of employee food-sa
 ![Ask Ainstein restaurant manager dashboard](src/assets/images/manager-dashboard-screenshot.png)
 
 - **Training overview:** Shows total employees, completed courses, stopped training, incomplete courses, and unopened courses.
+- **Location context:** Uses a fixed “My Restaurant” chip for the manager view, with chain-wide KPIs clearly labelled.
+- **Clear scope:** Chain-wide totals remain clearly distinguished from the illustrative restaurant and employee sample data.
 - **Needs Attention:** Highlights employees who are stuck in training, have not started, or need a course-related intervention.
 - **Training progress:** Compares status across teams and shows how many employees finished or dropped off.
 - **Employee roster:** Lists employees, roles, course status, progress, last activity, and the next available action.
-- **Manager actions:** Supports filtering, exporting a CSV, and opening employee details directly from the roster.
+- **Training period:** Uses “Annual Food Safety Training” rather than assuming a named or confirmed training year.
+- **Manager actions:** Supports filtering, exporting a CSV, opening employee details, and drafting a pre-filled manual follow-up message.
+
+Automated reminders are not implemented. The Follow Up flow is explicitly presented as a manual or proposed workflow.
 
 This screen is designed for a full-size office computer: the layout prioritizes scanability, status clarity, and quick follow-up over a mobile-first presentation.

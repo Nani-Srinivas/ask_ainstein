@@ -2,37 +2,26 @@ import {
   AlertCircle,
   ArrowRight,
   CheckCircle2,
-  ChevronDown,
   Clock,
   HelpCircle,
   MapPin,
   MessageSquare,
 } from 'lucide-react';
-import {
-  CHAIN_SUMMARY,
-  ILLUSTRATIVE_LOCATIONS,
-  type ProgressStage,
-} from '../data/trainingData';
+import { CHAIN_SUMMARY, type ProgressStage } from '../data/trainingData';
 
 export type QuickFilterTarget = 'all' | 'completed' | 'never_opened' | 'incomplete';
 
 interface KpiSummaryProps {
-  selectedLocation: string;
-  onLocationChange: (location: string) => void;
   onSelectFilter: (target: QuickFilterTarget) => void;
   onFilterByStage: (stage: ProgressStage) => void;
   onPlanQ3FollowUp: () => void;
 }
 
 export function KpiSummary({
-  selectedLocation,
-  onLocationChange,
   onSelectFilter,
   onFilterByStage,
   onPlanQ3FollowUp,
 }: KpiSummaryProps) {
-  const isFilteredLocation = selectedLocation !== ILLUSTRATIVE_LOCATIONS[0];
-
   const miniCohorts = [
     {
       stage: 'completed' as ProgressStage,
@@ -75,28 +64,15 @@ export function KpiSummary({
               </p>
             </div>
 
-            {/* Compact location selector pill */}
-            <div className="relative flex items-center shrink-0">
+            <div
+              className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-full border border-[#D5F0DF] bg-[#EAF7EF] px-3 text-[11.5px] font-medium text-[#009A44] dark:border-[#00B651]/20 dark:bg-[#00B651]/15 dark:text-[#00D460]"
+              aria-label="Current restaurant: My Restaurant"
+            >
               <MapPin
-                className="pointer-events-none absolute left-2.5 h-3 w-3 text-[#5C7065]"
+                className="h-3 w-3 text-[#009A44] dark:text-[#00D460]"
                 aria-hidden="true"
               />
-              <select
-                aria-label="Select restaurant location"
-                value={selectedLocation}
-                onChange={(e) => onLocationChange(e.target.value)}
-                className="h-8 max-w-[148px] appearance-none truncate rounded-full border border-[#DDE5DF] bg-[#F2F6F3] pl-7 pr-6 text-[11.5px] font-medium text-[#062B1A] hover:border-[#B6C8BC] focus:border-[#00B651] focus:outline-none dark:border-white/10 dark:bg-[#1B2A22] dark:text-emerald-50"
-              >
-                {ILLUSTRATIVE_LOCATIONS.map((loc) => (
-                  <option key={loc} value={loc}>
-                    {loc === ILLUSTRATIVE_LOCATIONS[0] ? 'All 40 Stores' : loc.replace(' (Sample)', '')}
-                  </option>
-                ))}
-              </select>
-              <ChevronDown
-                className="pointer-events-none absolute right-2 h-3 w-3 text-[#5C7065]"
-                aria-hidden="true"
-              />
+              <span>My Restaurant</span>
             </div>
           </div>
 
@@ -107,11 +83,9 @@ export function KpiSummary({
             <span className="mx-1.5 text-[#CBD6CE] dark:text-white/20">·</span>
             <span>40 restaurants (chain-wide)</span>
           </p>
-          {isFilteredLocation && (
-            <p className="mt-1 text-[11px] font-medium text-[#009A44] dark:text-[#00D460]">
-              KPI totals remain chain-wide; filter updates sample roster.
-            </p>
-          )}
+          <p className="mt-1 text-[11px] font-medium text-[#009A44] dark:text-[#00D460]">
+            My restaurant view · Chain-wide KPI totals shown
+          </p>
 
           {/* Dual rounded pill CTAs */}
           <div className="mt-4 grid grid-cols-2 gap-2.5">

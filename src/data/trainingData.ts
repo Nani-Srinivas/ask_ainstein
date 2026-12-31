@@ -105,6 +105,7 @@ export const CHAIN_COHORT_BREAKDOWN = [
 
 export const ILLUSTRATIVE_LOCATIONS = [
   'All 40 Restaurants (Chain-wide)',
+  'My Restaurant — Harbor Street #04 (Demo)',
   'Harbor Street #04 (Sample)',
   'Central Market #11 (Sample)',
   'Northgate Plaza #18 (Sample)',

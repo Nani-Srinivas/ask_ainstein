@@ -349,7 +349,11 @@ export function EmployeeTable({
                 onClick={onClearLocationFilter}
                 className="inline-flex items-center gap-1.5 rounded-full bg-[#EDF3EF] px-3 py-1 text-[11.5px] font-medium text-[#062B1A] dark:bg-[#1B2A22] dark:text-emerald-100"
               >
-                <span>{selectedLocation.replace(' (Sample)', '')}</span>
+                <span>
+                  {selectedLocation === 'My Restaurant — Harbor Street #04 (Demo)'
+                    ? 'My Restaurant'
+                    : selectedLocation.replace(' (Sample)', '')}
+                </span>
                 <X className="h-3 w-3" />
               </button>
             )}

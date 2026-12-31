@@ -34,7 +34,9 @@ export default function App() {
   const [darkMode, setDarkMode] = useState(false);
 
   // Filters & sorting
-  const [selectedLocation, setSelectedLocation] = useState<string>(ILLUSTRATIVE_LOCATIONS[0]);
+  const [selectedLocation, setSelectedLocation] = useState<string>(
+    'My Restaurant — Harbor Street #04 (Demo)'
+  );
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<StatusFilterValue>('all');
   const [roleFilter, setRoleFilter] = useState<'all' | EmployeeRole>('all');
@@ -136,7 +138,7 @@ export default function App() {
     setStatusFilter('all');
     setRoleFilter('all');
     setStageFilter('all');
-    setSelectedLocation(ILLUSTRATIVE_LOCATIONS[0]);
+    setSelectedLocation('My Restaurant — Harbor Street #04 (Demo)');
     setSortField('status');
     setSortDirection('asc');
     showToast('Filters reset to default view.');
@@ -145,9 +147,13 @@ export default function App() {
   const filteredEmployees = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
     const isAllLocations = selectedLocation === ILLUSTRATIVE_LOCATIONS[0];
+    const locationFilter =
+      selectedLocation === 'My Restaurant — Harbor Street #04 (Demo)'
+        ? 'Harbor Street #04 (Sample)'
+        : selectedLocation;
 
     const matches = SAMPLE_EMPLOYEES.filter((emp) => {
-      if (!isAllLocations && emp.location !== selectedLocation) return false;
+      if (!isAllLocations && emp.location !== locationFilter) return false;
       if (roleFilter !== 'all' && emp.role !== roleFilter) return false;
 
       if (stageFilter !== 'all') {
@@ -292,7 +298,7 @@ export default function App() {
                   </p>
                 </div>
                 <p className="text-[12px] text-[#5C7065] dark:text-emerald-100/65">
-                  Annual Cycle 2026
+                  Annual Food Safety Training
                   <span className="mx-1.5 text-[#CBD6CE] dark:text-white/20">·</span>
                   Chain-wide assignment data (40 restaurants)
                 </p>
@@ -301,8 +307,6 @@ export default function App() {
               {/* Row 1: Top 3-Column Bento Grid */}
               <div className="grid grid-cols-1 items-stretch gap-4 lg:grid-cols-[minmax(285px,1fr)_minmax(310px,1.08fr)_minmax(320px,1.12fr)]">
                 <KpiSummary
-                  selectedLocation={selectedLocation}
-                  onLocationChange={setSelectedLocation}
                   onSelectFilter={handleKpiFilter}
                   onFilterByStage={handleFilterByStage}
                   onPlanQ3FollowUp={() =>
