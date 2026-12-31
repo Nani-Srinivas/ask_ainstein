@@ -1,0 +1,6 @@
+{
+  "name": "Food Safety Training — Manager Dashboard",
+  "description": "Enterprise restaurant manager dashboard for tracking annual food safety training completion across 40 restaurants and 1,200 employees, identifying drop-offs at Question 3, and coordinating employee follow-ups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
