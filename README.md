@@ -28,7 +28,7 @@ This contains everything you need to run your app locally.
 
 The desktop dashboard gives restaurant managers a clear view of employee food-safety training and quickly identifies who needs support:
 
-![Ask Ainstein restaurant manager dashboard](src/assets/images/manager-dashboard-final.png)
+![Ask Ainstein restaurant manager dashboard](src/assets/images/manager-dashboard-current.png)
 
 - **Training overview:** Shows total employees, completed courses, stopped training, incomplete courses, and unopened courses.
 - **Location context:** Uses a fixed “Harbor Street #04” chip for the manager view, with chain-wide KPIs clearly labelled.
